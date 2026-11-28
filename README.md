@@ -22,7 +22,7 @@ Coming soon...
 Coming soon...
 
 ### In progress:
-> Chronology and Content
+> Release reworking.
 
 
 
