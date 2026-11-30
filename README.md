@@ -29,8 +29,7 @@ Coming soon...
 ## Releases
 
 
-\* *World generation is vanilla and differs from the original pack; the original's co-op survival can be played with a friend using the E4MC-RETRO version.*
-
+\* * In progress. It is being reworked.
 
 All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
