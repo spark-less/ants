@@ -30,7 +30,7 @@ Coming soon...
 ## Releases
 
 
-\* * In progress. It is being reworked.
+\* *In progress. It is being reworked.*
 
 All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
