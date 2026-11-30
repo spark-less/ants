@@ -34,12 +34,6 @@ Coming soon...
 
 All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
-Latest: [ANTS v0.1](https://github.com/spark-less/ants/releases/tag/v0.1)
-
-| File | Description |
-|------|-------------|
-| Ants v0.1 Core | Base pack, no online or LAN mods |
-| Ants v0.1 Core E4MC-RETRO | Same pack plus e4mc Retro for co-op over the internet |
 
 
 ## Installation
