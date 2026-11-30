@@ -159,3 +159,6 @@ The GitHub wiki is delayed.
 ants.spark@gmail.com
 
 Coming soon...
+
+## Credits
+> Coming soon...
