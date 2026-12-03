@@ -57,6 +57,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [NotEnoughItems](https://www.curseforge.com/minecraft/mc-mods/notenoughitems) | 1.6.1.9 |
 | [Slimevoid Library](https://github.com/SlimeVoid/SlimevoidLibrary) | 2.1.0.0 |
 | [ZoomMod](https://www.curseforge.com/minecraft/mc-mods/zoommod) | 1.2 |
+| [e4mc Retro](https://www.curseforge.com/minecraft/mc-mods/e4mc-retro)| 1.1.0 |
 
 All mods listed above belong to their respective authors.
 
