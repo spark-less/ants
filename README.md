@@ -117,7 +117,6 @@ Do not put it in the `mods` folder.
 
 </details>
 
-Done. Launch the instance and play.
 
 ## Mods Used
 
