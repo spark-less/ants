@@ -17,6 +17,9 @@ An independent, unofficial recreation of Mr.Freeze's "Ants" modpack, rebuilt fro
 
 \* *Master* - 1-30 series
 
+\* *Extended* - 31 series
+
+
 ## Content
 
 Coming soon...
