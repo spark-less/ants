@@ -23,7 +23,7 @@ An independent, unofficial recreation of Mr.Freeze's "Ants" modpack, rebuilt fro
 
 ## Content
 
-Coming soon...
+> Coming soon...
 
 ### In progress:
 
