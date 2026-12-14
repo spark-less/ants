@@ -70,7 +70,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 
 ## Official Links
 
-ants.spark@gmail.com
+*ants.spark@gmail.com*
 
 > Coming soon...
 
