@@ -11,7 +11,7 @@ Minecraft modpack based on Mr.Freeze's "ANTS" series.
 
 
 ## Project Status
-An independent, unofficial recreation of Mr.Freeze's "Ants" modpack, rebuilt from the videos and currently in alpha. 
+An independent, unofficial recreation of Mr.Freeze's "Ants" modpack, rebuilt from the videos and currently in working. 
 
 ## Chronology
 
@@ -76,3 +76,5 @@ Coming soon...
 
 ## Credits
 > Coming soon...
+
+
