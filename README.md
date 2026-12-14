@@ -55,7 +55,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [Gulliver Mod](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282337-mc-forge-1-6-4-gulliver-the-resizing-mod-v0-14-3#download) | 0.14.3 |
 | [Insta House](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1284919-insta-house-mod-v-8-0-full-completely-updated) | 5.3 |
 | [Legacy Java Fixer](https://www.curseforge.com/minecraft/mc-mods/legacy-java-fixer) | 1.0 |
-| [Little Blocks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282337-mc-forge-1-6-4-gulliver-the-resizing-mod-v0-14-3) | 2.2.4.1 |
+| [Little Blocks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282337-mc-forge-1-6-4-gulliver-the-resizing-mod-v0-14-3) | 2.2.2.1 |
 | [Lucky Block](https://www.curseforge.com/minecraft/mc-mods/lucky-block) | 4.2.1 |
 | [StartingInventory](https://www.curseforge.com/minecraft/mc-mods/startinginventory) | 9.11.1.932 |
 | [NotEnoughItems](https://www.curseforge.com/minecraft/mc-mods/notenoughitems) | 1.6.1.9 |
