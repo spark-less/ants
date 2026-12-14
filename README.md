@@ -66,7 +66,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 
 ## Wiki
 
-> The GitHub wiki is delayed.
+> The wiki is delayed.
 
 ## Official Links
 
