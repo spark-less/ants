@@ -66,7 +66,7 @@ All mods listed above belong to their respective authors.
 
 ## Wiki
 
-The GitHub wiki is delayed.
+> The GitHub wiki is delayed.
 
 ## Official Links
 
