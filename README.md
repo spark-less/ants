@@ -59,7 +59,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [Lucky Block](https://www.curseforge.com/minecraft/mc-mods/lucky-block) | 4.2.1 |
 | [StartingInventory](https://www.curseforge.com/minecraft/mc-mods/startinginventory) | 9.11.1.932 |
 | [NotEnoughItems](https://www.curseforge.com/minecraft/mc-mods/notenoughitems) | 1.6.1.9 |
-| [Slimevoid Library](https://github.com/SlimeVoid/SlimevoidLibrary) | 2.1.0.0 |
+| [Slimevoid Library](https://github.com/SlimeVoid/SlimevoidLibrary) | 2.0.3.0 |
 | [ZoomMod](https://www.curseforge.com/minecraft/mc-mods/zoommod) | 1.2 |
 
 *All mods listed above belong to their respective authors.*
