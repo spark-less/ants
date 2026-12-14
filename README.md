@@ -62,7 +62,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [Slimevoid Library](https://github.com/SlimeVoid/SlimevoidLibrary) | 2.1.0.0 |
 | [ZoomMod](https://www.curseforge.com/minecraft/mc-mods/zoommod) | 1.2 |
 
-All mods listed above belong to their respective authors.
+*All mods listed above belong to their respective authors.*
 
 ## Wiki
 
