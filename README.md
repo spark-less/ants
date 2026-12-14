@@ -21,10 +21,6 @@ An independent, unofficial recreation of Mr.Freeze's "Ants" modpack, rebuilt fro
 
 \* *Final* - 32-33 series
 
-## Content
-
-> Coming soon...
-
 ### In progress:
 
 > Release reworking.
@@ -63,10 +59,6 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [ZoomMod](https://www.curseforge.com/minecraft/mc-mods/zoommod) | 1.2 |
 
 *All mods listed above belong to their respective authors.*
-
-## Wiki
-
-> The wiki is delayed.
 
 ## Official Links
 
