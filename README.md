@@ -44,8 +44,8 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [AtomicStryker Update Check Mod](https://openeye.openmods.info/mod/as_updatecheck/1.1.1) | 1.1.1 |
 | [bspkrsCore](https://www.curseforge.com/minecraft/mc-mods/bspkrscore) | 9.1.11.953 |
 | [CodeChickenCore](https://modrinth.com/mod/codechicken-core) | 0.9.0.9 |
-| [Custom NPCs](https://www.curseforge.com/minecraft/mc-mods/custom-npcs) | 1.6.4 |
 | [CodeChickenLib](https://github.com/Chicken-Bones/CodeChickenLib) | 1.0.0.62 |
+| [Custom NPCs](https://www.curseforge.com/minecraft/mc-mods/custom-npcs) | 1.6.4 |
 | [DrZhark's CustomSpawner](https://openeye.openmods.info/mod/customspawner/3.0.0) | 3.0.0 |
 | [DrZhark's Mo'Creatures Mod](https://www.curseforge.com/minecraft/mc-mods/mo-creatures) | 6.1.0 |
 | [Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamic-lights) | 1.2.8 |
