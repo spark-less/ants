@@ -9,7 +9,8 @@ Minecraft modpack based on Mr.Freeze's "Ants" series.
 
 
 > [!IMPORTANT]
-> This project is unofficial. I am not Mr.Freeze and I am not affiliated with him in any way.
+> This project is unofficial.
+> I am not Mr.Freeze and I am not affiliated with him in any way.
 
 
 ## Project Status
