@@ -39,7 +39,7 @@ All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
 ## Mods Used
 
-Where a mod is not available on CurseForge, the link leads to another source.
+> Where a mod is not available on CurseForge, the link leads to another source.
 
 | Mod | Version |
 | --- | --- |
@@ -61,6 +61,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [Slimevoid Library](https://github.com/SlimeVoid/SlimevoidLibrary) | 2.0.3.0 |
 | [StartingInventory](https://www.curseforge.com/minecraft/mc-mods/startinginventory) | 9.11.1.932 |
 | [ZoomMod](https://www.curseforge.com/minecraft/mc-mods/zoommod) | 1.2 |
+
 
 *All mods listed above belong to their respective authors.*
 
