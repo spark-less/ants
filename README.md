@@ -33,7 +33,7 @@ An independent, unofficial recreation of Mr.Freeze's "Ants" modpack, rebuilt fro
 ## Releases
 
 
-\* *In progress. It is being reworked.*
+\* *Releases currently in development.*
 
 All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
