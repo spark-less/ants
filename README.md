@@ -54,6 +54,7 @@ Where a mod is not available on CurseForge, the link leads to another source.
 | [Legacy Java Fixer](https://www.curseforge.com/minecraft/mc-mods/legacy-java-fixer) | 1.0 |
 | [Little Blocks](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282337-mc-forge-1-6-4-gulliver-the-resizing-mod-v0-14-3) | 2.2.2.1 |
 | [Lucky Block](https://www.curseforge.com/minecraft/mc-mods/lucky-block) | 4.2.1 |
+|[Mo’ Chickens](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1292735-v1-7-0-001-updated-for-mc-1-8-1-mo-chickens-the)| 1.1 |
 | [NotEnoughItems](https://www.curseforge.com/minecraft/mc-mods/notenoughitems) | 1.6.1.9 |
 | [Slimevoid Library](https://github.com/SlimeVoid/SlimevoidLibrary) | 2.0.3.0 |
 | [StartingInventory](https://www.curseforge.com/minecraft/mc-mods/startinginventory) | 9.11.1.932 |
