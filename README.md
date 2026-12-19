@@ -74,6 +74,8 @@ All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
 *Java 8*
 
+*RAM 3GB* 
+
 
 ## Official Links
 
