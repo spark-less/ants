@@ -81,4 +81,4 @@ All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
 *ants.spark@gmail.com*
 
-No other contacts yet
+No other contacts yet.
