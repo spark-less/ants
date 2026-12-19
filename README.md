@@ -66,6 +66,15 @@ All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
 *All mods listed above belong to their respective authors.*
 
+## Requirements
+
+*Minecraft 1.6.4*
+
+*Forge 9.11.1.965*
+
+*Java 8*
+
+
 ## Official Links
 
 *ants.spark@gmail.com*
