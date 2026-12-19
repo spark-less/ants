@@ -26,7 +26,7 @@ An independent, unofficial recreation of Mr.Freeze's "Ants" modpack, rebuilt fro
 
 ### In progress:
 
-> Release reworking.
+> The releases are almost finished.
 
 
 
