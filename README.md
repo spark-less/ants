@@ -70,7 +70,7 @@ All releases: [Releases page](https://github.com/spark-less/ants/releases/)
 
 *ants.spark@gmail.com*
 
-> Coming soon...
+No other contacts yet
 
 ## Credits
 > Coming soon...
